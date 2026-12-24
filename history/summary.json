@@ -13,41 +13,8 @@
     "time": 213,
     "timeDay": 179,
     "timeWeek": 300,
-    "timeMonth": 254,
+    "timeMonth": 259,
     "timeYear": 214,
     "dailyMinutesDown": {}
-  },
-  {
-    "name": "Cal",
-    "url": "https://cal.danielconstantin.net",
-    "icon": "https://icons.duckduckgo.com/ip3/cal.danielconstantin.net.ico",
-    "slug": "cal",
-    "status": "up",
-    "uptime": "99.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.72%",
-    "time": 3666,
-    "timeDay": 4830,
-    "timeWeek": 4032,
-    "timeMonth": 4013,
-    "timeYear": 3666,
-    "dailyMinutesDown": {
-      "2026-01-01": 48,
-      "2026-03-05": 44,
-      "2026-03-23": 72,
-      "2026-04-30": 106,
-      "2026-06-06": 83,
-      "2026-06-17": 44,
-      "2026-06-25": 111,
-      "2026-06-28": 35,
-      "2026-07-21": 145,
-      "2026-07-22": 114,
-      "2026-09-24": 323,
-      "2026-10-01": 89,
-      "2026-09-30": 84,
-      "2026-10-03": 156
-    }
   }
 ]
